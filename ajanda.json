@@ -1,0 +1,40 @@
+{
+    "2026-12-08": {
+        "gorevler": [],
+        "sayaclar": {
+            "su": {
+                "ad": "💧 Su Tüketimi",
+                "mevcut": 0,
+                "hedef": 3500,
+                "adim": 500,
+                "birim": "ml"
+            },
+            "kitap": {
+                "ad": "📖 Kitap Okuma",
+                "mevcut": 0,
+                "hedef": 10,
+                "adim": 5,
+                "birim": "sayfa"
+            }
+        }
+    },
+    "2026-12-12": {
+        "gorevler": [],
+        "sayaclar": {
+            "su": {
+                "ad": "💧 Su Tüketimi",
+                "mevcut": 0,
+                "hedef": 3500,
+                "adim": 500,
+                "birim": "ml"
+            },
+            "kitap": {
+                "ad": "📖 Kitap Okuma",
+                "mevcut": 0,
+                "hedef": 10,
+                "adim": 5,
+                "birim": "sayfa"
+            }
+        }
+    }
+}

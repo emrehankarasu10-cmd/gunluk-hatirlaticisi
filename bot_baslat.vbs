@@ -1,0 +1,1 @@
+CreateObject("WScript.Shell").Run "pythonw.exe ""D:\gunluk-hatirlaticisi\bot.py""", 0, False
