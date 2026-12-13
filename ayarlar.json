@@ -6,4 +6,12 @@
     "son_sabah_tarih": "",
     "son_ogle_tarih": "",
     "son_aksam_tarih": ""
+    "id": "a1b2c3d4",
+    "saat": "18:30",
+    "gorev": "Ders çalışma bloğu",
+    "tek_sefer": false,
+    "aktif": true,
+    "caliyor": false,
+    "tekrar_sayisi": 0,
+    "son_tetiklenme": ""
 }
