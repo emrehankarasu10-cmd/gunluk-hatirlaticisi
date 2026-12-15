@@ -37,7 +37,7 @@ MENU_BUTONLARI = {
     "📋 Bugünün Görevleri",
     "📊 Günlük Sayaçlar",
     "➕ Görev Ekle",
-    "🚮 Görev Sil",
+    "🗑️ Görev Sil",
     "🔁 Sabit Rutin Ekle",
     "⏰ Kurulu Alarmlar",
     "🔔 Alarm Kur",
@@ -133,14 +133,13 @@ def guvenli_mesaj_duzenle(metin, chat_id, message_id, reply_markup=None):
 
 def ana_menu_klavyesi():
     markup = types.ReplyKeyboardMarkup(resize_keyboard=True, row_width=2)
-    butonlar = [types.KeyboardButton(metin) for metin in [
-        "📋 Bugünün Görevleri", "📊 Günlük Sayaçlar",
-        "➕ Görev Ekle", "🔁 Sabit Rutin Ekle",
-        "⏰ Kurulu Alarmlar", "🔔 Alarm Kur",
-        "📅 Ajanda Geçmişi", "ℹ️ Yardım"
-    ]]
-    markup.add(*butonlar)
+    markup.row("📋 Bugünün Görevleri", "📊 Günlük Sayaçlar")
+    markup.row("➕ Görev Ekle", "🗑️ Görev Sil")
+    markup.row("🔁 Sabit Rutin Ekle", "📅 Ajanda Geçmişi")
+    markup.row("⏰ Kurulu Alarmlar", "🔔 Alarm Kur")
+    markup.row("ℹ️ Yardım")
     return markup
+ 
 
 
 def gun_islem_klavyesi(tarih):
